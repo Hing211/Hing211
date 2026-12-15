@@ -23,6 +23,7 @@
 - 24 行已核對證據；2 間 HSCLI 公司
 - 方法、限制、AI 使用紀錄和工作簿全部公開
 - MTR 是香港法定機構，不是中資企業；分數是披露完整度，不是氣候表現或公司排名
+- [ISSB／HKFRS S2 學習筆記](https://github.com/Hing211/hkex-climate-disclosure-radar/tree/main/learning)：中電 Week 1、HKEX Part D ↔ HKFRS S2 crosswalk、sustainable finance 學習路線
 
 **AI 使用聲明：** 本研究的 rubric 設計、頁面整理、資料抽取、所有分數、引文、頁碼和文字草擬有 AI 協助。完整紀錄公開在 [ai-use-log.csv](https://github.com/Hing211/hkex-climate-disclosure-radar/blob/main/ai-use-log.csv)。
 
