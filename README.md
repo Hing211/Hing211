@@ -6,7 +6,7 @@
 
 目前正尋找 **2027 年 ESG 研究、報告、氣候風險或可持續發展** 相關職位（香港為主，中資企業優先）。
 
-> **AI 使用聲明：** 本研究的 rubric 設計、頁面整理、資料抽取、所有分數、引文、頁碼和和文字草擬有 AI 協助。完整紀錄公開在 [ai-use-log.csv](https://github.com/Hing211/hkex-climate-disclosure-radar/blob/main/ai-use-log.csv)。
+> **AI 使用聲明：** 本研究的 rubric 設計、頁面整理、資料抽取、所有分數、引文、頁碼和文字草擬有 AI 協助。完整紀錄公開在 [ai-use-log.csv](https://github.com/Hing211/hkex-climate-disclosure-radar/blob/main/ai-use-log.csv)。
 
 ---
 
